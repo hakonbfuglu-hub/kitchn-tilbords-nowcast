@@ -1,1 +1,1 @@
-kjoring=46137376382 hendelse=schedule commit=acf7238eaa66409945c743ed063def141ed7ca57 tid=2026-11-28T11:28:27Z
+kjoring=46255152913 hendelse=schedule commit=62de0e499dcc149f51bd80566278abc9bdd5e2e1 tid=2026-11-29T11:34:34Z
