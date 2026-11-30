@@ -10,10 +10,10 @@ Nedre anslag på salg i fysiske butikker: fall i lager per vare og butikk fra é
 
 | Kontroll | Status | Resultat | Krav |
 |---|---|---|---|
-| 1 Søndag nær null | FEIL | søndag = 55% av en vanlig dag | søndag < 25 % av median hverdag |
+| 1 Søndag nær null | FEIL | søndag = 58% av en vanlig dag | søndag < 25 % av median hverdag |
 | 2 Ukemønster | OK | største dager: lør, ons; man-ons 32,692 mot tor-lør 34,711 enheter | lørdag blant de to største; man-ons lavere enn tor-lør |
 | 3 Stabil fordeling | FEIL | korrelasjon kategorier 0.94, butikker 0.14 | kategorier ≥ 0,85 og butikker ≥ 0,80 (første mot andre halvdel før Black Week) |
-| 4 Black Week-løft | FEIL | totalt x1.64; kampanjevarer x1.58, fullpris x1.84 | totalt > 1,3x ukene før, og større løft på kampanjevarer enn fullpris |
+| 4 Black Week-løft | FEIL | totalt x1.48; kampanjevarer x1.44, fullpris x1.64 | totalt > 1,3x ukene før, og større løft på kampanjevarer enn fullpris |
 | 5 Nivå | FEIL | anslaget x 365 = 265% av årsomsetningen i butikk | 20-150 % (nedre anslag; november er ikke en snittmåned) |
 
 Oppdatering av lagertall: Løpende: lageret endrer seg i løpet av dagen
@@ -41,6 +41,7 @@ Sentrallager holdt utenfor: 80, 582
 | 2026-11-27 | fre | 23.9 | 50 702 | 18.68 | 31 597 | 77% | 497 | 557 / 305 | vare x butikk |
 | 2026-11-28 | lør | 23.5 | 69 117 | 25.66 | 17 186 | 76% | 43 969 316 | 690 / 130 | vare x butikk |
 | 2026-11-29 | søn | 24.1 | 49 867 | 18.55 | 7 432 | 76% | 535 | 622 / 76 | vare x butikk |
+| 2026-11-30 | man | 25.4 | 20 294 | 7.94 | 8 108 | 79% | 180 | 648 / 226 | vare x butikk |
 
 ## Tilbords
 
@@ -48,10 +49,10 @@ Sentrallager holdt utenfor: 80, 582
 
 | Kontroll | Status | Resultat | Krav |
 |---|---|---|---|
-| 1 Søndag nær null | FEIL | søndag = 58% av en vanlig dag | søndag < 25 % av median hverdag |
+| 1 Søndag nær null | FEIL | søndag = 59% av en vanlig dag | søndag < 25 % av median hverdag |
 | 2 Ukemønster | OK | største dager: fre, lør; man-ons 9,622 mot tor-lør 13,406 enheter | lørdag blant de to største; man-ons lavere enn tor-lør |
 | 3 Stabil fordeling | OK | korrelasjon kategorier 0.99, butikker 0.87 | kategorier ≥ 0,85 og butikker ≥ 0,80 (første mot andre halvdel før Black Week) |
-| 4 Black Week-løft | FEIL | totalt x1.73; kampanjevarer x1.68, fullpris x1.92 | totalt > 1,3x ukene før, og større løft på kampanjevarer enn fullpris |
+| 4 Black Week-løft | FEIL | totalt x1.57; kampanjevarer x1.53, fullpris x1.73 | totalt > 1,3x ukene før, og større løft på kampanjevarer enn fullpris |
 | 5 Nivå | FEIL | anslaget x 365 = 248% av årsomsetningen i butikk | 20-150 % (nedre anslag; november er ikke en snittmåned) |
 
 Oppdatering av lagertall: Løpende: lageret endrer seg i løpet av dagen
@@ -79,4 +80,5 @@ Sentrallager holdt utenfor: ingen
 | 2026-11-27 | fre | 24.0 | 20 465 | 7.08 | 11 047 | 77% | 0 | 576 / 285 | vare x butikk |
 | 2026-11-28 | lør | 23.5 | 25 434 | 9.07 | 3 540 | 75% | 0 | 664 / 140 | vare x butikk |
 | 2026-11-29 | søn | 24.1 | 17 573 | 6.14 | 1 507 | 75% | 0 | 593 / 78 | vare x butikk |
+| 2026-11-30 | man | 25.4 | 8 061 | 2.68 | 2 340 | 79% | 0 | 642 / 239 | vare x butikk |
 
