@@ -22,7 +22,6 @@ Sentrallager holdt utenfor: 582
 
 | Salgsdag | Dag | Timer | Solgt, enheter | Mill. kr (medlem, inkl. mva) | Påfyll | Andel salg kampanje | Sentrallager ut | Nett: gikk tom / tilbake | Metode |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 2026-11-12 | tor | 24.0 | 28 445 | 9.87 | 21 486 | 77% | 93 | 293 / 262 | vare x butikk |
 | 2026-11-13 | fre | 23.9 | 31 920 | 10.78 | 17 217 | 77% | 167 | 214 / 160 | vare x butikk |
 | 2026-11-14 | lør | 24.1 | 38 490 | 13.20 | 7 096 | 77% | 202 | 224 / 111 | vare x butikk |
 | 2026-11-15 | søn | 24.2 | 4 034 | 1.44 | 2 254 | 80% | 22 | 228 / 203 | vare x butikk |
@@ -43,6 +42,7 @@ Sentrallager holdt utenfor: 582
 | 2026-12-01 | tir | 31.5 | 57 272 | 20.41 | 26 419 | 57% | 259 | 635 / 610 | vare x butikk |
 | 2026-12-02 | ons | 29.2 | 27 598 | 7.29 | 18 510 | 75% | 185 | 306 / 279 | vare x butikk |
 | 2026-12-03 | tor | 26.5 | 26 783 | 7.13 | 21 656 | 75% | 112 | 195 / 203 | vare x butikk |
+| 2026-12-05 | lør | 31.6 | 36 005 | 9.76 | 34 243 | 75% | 162 | 235 / 243 | vare x butikk |
 
 ## Tilbords
 
@@ -62,7 +62,6 @@ Sentrallager holdt utenfor: ingen
 
 | Salgsdag | Dag | Timer | Solgt, enheter | Mill. kr (medlem, inkl. mva) | Påfyll | Andel salg kampanje | Sentrallager ut | Nett: gikk tom / tilbake | Metode |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 2026-11-12 | tor | 24.0 | 12 869 | 4.10 | 5 641 | 82% | 0 | 322 / 390 | vare x butikk |
 | 2026-11-13 | fre | 23.9 | 12 536 | 4.14 | 4 368 | 78% | 0 | 241 / 188 | vare x butikk |
 | 2026-11-14 | lør | 24.1 | 14 427 | 4.70 | 785 | 78% | 0 | 220 / 113 | vare x butikk |
 | 2026-11-15 | søn | 24.2 | 1 905 | 0.63 | 923 | 82% | 0 | 257 / 242 | vare x butikk |
@@ -83,4 +82,5 @@ Sentrallager holdt utenfor: ingen
 | 2026-12-01 | tir | 31.5 | 18 190 | 6.55 | 8 483 | 65% | 0 | 624 / 668 | vare x butikk |
 | 2026-12-02 | ons | 29.1 | 6 824 | 2.56 | 4 826 | 66% | 0 | 299 / 294 | vare x butikk |
 | 2026-12-03 | tor | 26.4 | 6 365 | 2.33 | 14 215 | 64% | 0 | 174 / 152 | vare x butikk |
+| 2026-12-05 | lør | 31.7 | 9 001 | 3.19 | 10 990 | 66% | 0 | 206 / 206 | vare x butikk |
 
