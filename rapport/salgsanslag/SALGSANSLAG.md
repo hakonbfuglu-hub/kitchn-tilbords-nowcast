@@ -22,7 +22,6 @@ Sentrallager holdt utenfor: 582
 
 | Salgsdag | Dag | Timer | Solgt, enheter | Mill. kr (medlem, inkl. mva) | Påfyll | Andel salg kampanje | Sentrallager ut | Nett: gikk tom / tilbake | Metode |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 2026-11-15 | søn | 24.2 | 4 034 | 1.44 | 2 254 | 80% | 22 | 228 / 203 | vare x butikk |
 | 2026-11-16 | man | 23.8 | 25 578 | 8.62 | 46 260 607 | 77% | 92 | 273 / 256 | vare x butikk |
 | 2026-11-17 | tir | 24.0 | 2 297 960 | 2727.35 | 18 472 | 100% | 93 | 263 / 149 | vare x butikk |
 | 2026-11-18 | ons | 24.0 | 48 461 | 19.54 | 25 384 | 88% | 77 | 218 / 120 | vare x butikk |
@@ -43,6 +42,7 @@ Sentrallager holdt utenfor: 582
 | 2026-12-05 | lør | 31.6 | 36 005 | 9.76 | 34 243 | 75% | 162 | 235 / 243 | vare x butikk |
 | 2026-12-06 | søn | 23.7 | 32 691 | 8.74 | 6 678 | 76% | 124 | 246 / 225 | vare x butikk |
 | 2026-12-07 | man | 25.2 | 21 526 | 6.13 | 11 388 | 77% | 44 | 269 / 558 | vare x butikk |
+| 2026-12-09 | ons | 51.4 | 59 530 | 20.38 | 47 043 | 59% | 299 | 695 / 590 | vare x butikk |
 
 ## Tilbords
 
@@ -62,7 +62,6 @@ Sentrallager holdt utenfor: ingen
 
 | Salgsdag | Dag | Timer | Solgt, enheter | Mill. kr (medlem, inkl. mva) | Påfyll | Andel salg kampanje | Sentrallager ut | Nett: gikk tom / tilbake | Metode |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 2026-11-15 | søn | 24.2 | 1 905 | 0.63 | 923 | 82% | 0 | 257 / 242 | vare x butikk |
 | 2026-11-16 | man | 23.8 | 9 661 | 3.05 | 5 149 | 79% | 0 | 292 / 314 | vare x butikk |
 | 2026-11-17 | tir | 24.0 | 9 850 | 3.09 | 6 830 | 78% | 0 | 289 / 246 | vare x butikk |
 | 2026-11-18 | ons | 24.0 | 9 356 | 2.91 | 6 590 | 78% | 0 | 238 / 151 | vare x butikk |
@@ -83,4 +82,5 @@ Sentrallager holdt utenfor: ingen
 | 2026-12-05 | lør | 31.7 | 9 001 | 3.19 | 10 990 | 66% | 0 | 206 / 206 | vare x butikk |
 | 2026-12-06 | søn | 23.8 | 7 332 | 2.59 | 2 766 | 68% | 0 | 224 / 202 | vare x butikk |
 | 2026-12-07 | man | 25.2 | 7 067 | 2.58 | 3 230 | 59% | 0 | 242 / 560 | vare x butikk |
+| 2026-12-09 | ons | 51.4 | 23 797 | 7.92 | 18 130 | 64% | 0 | 676 / 553 | vare x butikk |
 

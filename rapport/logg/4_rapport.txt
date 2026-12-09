@@ -1,32 +1,32 @@
 # Kitchn og Tilbords: siste kjøring
 
-## Kitchn (2026-12-07, 27 kjøringer)
+## Kitchn (2026-12-09, 28 kjøringer)
 
 ![Kitchn](kitchn_utvikling.png)
 
 | Mål | Siste | Forrige |
 |---|---:|---:|
-| Varer | 33 537 | 33 555 |
-| Andel med kampanje | 29,6 % | 31,2 % |
+| Varer | 33 523 | 33 537 |
+| Andel med kampanje | 29,5 % | 29,6 % |
 | Andel Black Weeks-merket | 0,0 % | 0,0 % |
-| Snittrabatt medlem | 10,8 % | 11,4 % |
-| Snittrabatt ikke-medlem | 10,8 % | 11,4 % |
-| Prisindeks medlem (basis 100) | 96,3 | 95,5 |
-| Andel på nettlager | 74,1 % | 73,2 % |
+| Snittrabatt medlem | 11,1 % | 10,8 % |
+| Snittrabatt ikke-medlem | 11,1 % | 10,8 % |
+| Prisindeks medlem (basis 100) | 95,5 | 96,3 |
+| Andel på nettlager | 73,6 % | 74,1 % |
 
-## Tilbords (2026-12-07, 27 kjøringer)
+## Tilbords (2026-12-09, 28 kjøringer)
 
 ![Tilbords](tilbords_utvikling.png)
 
 | Mål | Siste | Forrige |
 |---|---:|---:|
-| Varer | 35 814 | 35 724 |
-| Andel med kampanje | 24,7 % | 24,4 % |
+| Varer | 35 728 | 35 814 |
+| Andel med kampanje | 25,4 % | 24,7 % |
 | Andel Black Weeks-merket | 0,0 % | 0,0 % |
-| Snittrabatt medlem | 8,3 % | 7,8 % |
-| Snittrabatt ikke-medlem | 8,2 % | 7,6 % |
-| Prisindeks medlem (basis 100) | 101,6 | 102,3 |
-| Andel på nettlager | 75,7 % | 74,8 % |
+| Snittrabatt medlem | 8,3 % | 8,3 % |
+| Snittrabatt ikke-medlem | 8,2 % | 8,2 % |
+| Prisindeks medlem (basis 100) | 101,6 | 101,6 |
+| Andel på nettlager | 75,4 % | 75,7 % |
 
 Full rapport: `rapport/kitchn_tracker.xlsx` og `rapport/tilbords_tracker.xlsx`. Forklaring av målene står i arket «Forklaring».
 
