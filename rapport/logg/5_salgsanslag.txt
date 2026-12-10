@@ -4,37 +4,37 @@
 
 | Kontroll | Status | Resultat | Krav |
 |---|---|---|---|
-| 1 Søndag nær null | FEIL | søndag = 62% av en vanlig dag | søndag < 25 % av median hverdag |
-| 2 Ukemønster | OK | største dager: fre, lør; man-ons 9,622 mot tor-lør 13,406 enheter | lørdag blant de to største; man-ons lavere enn tor-lør |
-| 3 Stabil fordeling | OK | korrelasjon kategorier 0.99, butikker 0.87 | kategorier ≥ 0,85 og butikker ≥ 0,80 (første mot andre halvdel før Black Week) |
+| 1 Søndag nær null | FEIL | søndag = 60% av en vanlig dag | søndag < 25 % av median hverdag |
+| 2 Ukemønster | OK | største dager: fre, lør; man-ons 9,494 mot tor-lør 13,210 enheter | lørdag blant de to største; man-ons lavere enn tor-lør |
+| 3 Stabil fordeling | OK | korrelasjon kategorier 0.99, butikker 0.86 | kategorier ≥ 0,85 og butikker ≥ 0,80 (første mot andre halvdel før Black Week) |
 | 4 Black Week-løft | FEIL | totalt x1.57; kampanjevarer x1.53, fullpris x1.73 | totalt > 1,3x ukene før, og større løft på kampanjevarer enn fullpris |
-| 5 Nivå | FEIL | anslaget x 365 = 248% av årsomsetningen i butikk | 20-150 % (nedre anslag; november er ikke en snittmåned) |
+| 5 Nivå | FEIL | anslaget x 365 = 244% av årsomsetningen i butikk | 20-150 % (nedre anslag; november er ikke en snittmåned) |
 
 Oppdatering av lagertall: Løpende: lageret endrer seg i løpet av dagen
 
-Sentrallager holdt utenfor: ingen
+Sentrallager holdt utenfor: 758
 
 | Salgsdag | Dag | Timer | Solgt, enheter | Mill. kr (medlem, inkl. mva) | Påfyll | Andel salg kampanje | Sentrallager ut | Nett: gikk tom / tilbake | Metode |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 2026-11-16 | man | 23.8 | 9 661 | 3.05 | 5 149 | 79% | 0 | 292 / 314 | vare x butikk |
-| 2026-11-17 | tir | 24.0 | 9 850 | 3.09 | 6 830 | 78% | 0 | 289 / 246 | vare x butikk |
-| 2026-11-18 | ons | 24.0 | 9 356 | 2.91 | 6 590 | 78% | 0 | 238 / 151 | vare x butikk |
-| 2026-11-19 | tor | 23.9 | 10 863 | 3.69 | 7 274 | 78% | 0 | 291 / 248 | vare x butikk |
-| 2026-11-20 | fre | 24.0 | 13 963 | 4.65 | 5 904 | 77% | 0 | 314 / 157 | vare x butikk |
-| 2026-11-21 | lør | 24.0 | 15 777 | 5.42 | 707 | 77% | 0 | 321 / 176 | vare x butikk |
-| 2026-11-22 | søn | 24.1 | 2 969 | 1.08 | 1 647 | 81% | 0 | 388 / 78 | vare x butikk |
-| 2026-11-24 | tir | 33.3 | 19 401 | 6.64 | 15 280 | 77% | 0 | 467 / 242 | vare x butikk |
-| 2026-11-25 | ons | 22.8 | 11 513 | 3.94 | 5 691 | 77% | 0 | 328 / 287 | vare x butikk |
-| 2026-11-26 | tor | 23.8 | 14 895 | 5.10 | 8 427 | 76% | 0 | 374 / 261 | vare x butikk |
-| 2026-11-27 | fre | 24.0 | 20 465 | 7.08 | 11 047 | 77% | 0 | 576 / 285 | vare x butikk |
-| 2026-11-28 | lør | 23.5 | 25 434 | 9.07 | 3 540 | 75% | 0 | 664 / 140 | vare x butikk |
-| 2026-11-29 | søn | 24.1 | 17 573 | 6.14 | 1 507 | 75% | 0 | 593 / 78 | vare x butikk |
-| 2026-11-30 | man | 25.4 | 8 061 | 2.68 | 2 340 | 79% | 0 | 642 / 239 | vare x butikk |
-| 2026-12-01 | tir | 31.5 | 18 190 | 6.55 | 8 483 | 65% | 0 | 624 / 668 | vare x butikk |
-| 2026-12-02 | ons | 29.1 | 6 824 | 2.56 | 4 826 | 66% | 0 | 299 / 294 | vare x butikk |
-| 2026-12-03 | tor | 26.4 | 6 365 | 2.33 | 14 215 | 64% | 0 | 174 / 152 | vare x butikk |
-| 2026-12-05 | lør | 31.7 | 9 001 | 3.19 | 10 990 | 66% | 0 | 206 / 206 | vare x butikk |
-| 2026-12-06 | søn | 23.8 | 7 332 | 2.59 | 2 766 | 68% | 0 | 224 / 202 | vare x butikk |
-| 2026-12-07 | man | 25.2 | 7 067 | 2.58 | 3 230 | 59% | 0 | 242 / 560 | vare x butikk |
-| 2026-12-09 | ons | 51.4 | 23 797 | 7.92 | 18 130 | 64% | 0 | 676 / 553 | vare x butikk |
+| 2026-11-17 | tir | 24.0 | 9 686 | 3.03 | 6 830 | 78% | 164 | 289 / 246 | vare x butikk |
+| 2026-11-18 | ons | 24.0 | 9 248 | 2.87 | 6 537 | 78% | 108 | 238 / 151 | vare x butikk |
+| 2026-11-19 | tor | 23.9 | 10 729 | 3.65 | 7 270 | 78% | 134 | 291 / 248 | vare x butikk |
+| 2026-11-20 | fre | 24.0 | 13 772 | 4.58 | 5 524 | 78% | 191 | 314 / 157 | vare x butikk |
+| 2026-11-21 | lør | 24.0 | 15 521 | 5.34 | 704 | 77% | 256 | 321 / 176 | vare x butikk |
+| 2026-11-22 | søn | 24.1 | 2 955 | 1.08 | 1 645 | 81% | 14 | 388 / 78 | vare x butikk |
+| 2026-11-24 | tir | 33.3 | 19 142 | 6.55 | 15 028 | 77% | 259 | 467 / 242 | vare x butikk |
+| 2026-11-25 | ons | 22.8 | 11 384 | 3.89 | 5 689 | 77% | 129 | 328 / 287 | vare x butikk |
+| 2026-11-26 | tor | 23.8 | 14 700 | 5.03 | 8 379 | 76% | 195 | 374 / 261 | vare x butikk |
+| 2026-11-27 | fre | 24.0 | 20 152 | 6.97 | 11 036 | 77% | 313 | 576 / 285 | vare x butikk |
+| 2026-11-28 | lør | 23.5 | 25 082 | 8.94 | 3 536 | 75% | 352 | 664 / 140 | vare x butikk |
+| 2026-11-29 | søn | 24.1 | 17 379 | 6.08 | 1 501 | 75% | 194 | 593 / 78 | vare x butikk |
+| 2026-11-30 | man | 25.4 | 7 951 | 2.64 | 2 328 | 79% | 110 | 642 / 239 | vare x butikk |
+| 2026-12-01 | tir | 31.5 | 17 855 | 6.43 | 8 389 | 65% | 335 | 624 / 668 | vare x butikk |
+| 2026-12-02 | ons | 29.1 | 6 757 | 2.53 | 4 818 | 66% | 67 | 299 / 294 | vare x butikk |
+| 2026-12-03 | tor | 26.4 | 6 292 | 2.30 | 14 212 | 64% | 73 | 174 / 152 | vare x butikk |
+| 2026-12-05 | lør | 31.7 | 8 872 | 3.15 | 10 671 | 66% | 129 | 206 / 206 | vare x butikk |
+| 2026-12-06 | søn | 23.8 | 7 268 | 2.57 | 2 766 | 69% | 64 | 224 / 202 | vare x butikk |
+| 2026-12-07 | man | 25.2 | 7 019 | 2.56 | 3 230 | 59% | 48 | 242 / 560 | vare x butikk |
+| 2026-12-09 | ons | 51.4 | 23 398 | 7.80 | 18 123 | 64% | 399 | 676 / 553 | vare x butikk |
+| 2026-12-10 | tor | 25.8 | 15 425 | 5.17 | 9 193 | 65% | 161 | 406 / 444 | vare x butikk |
 
