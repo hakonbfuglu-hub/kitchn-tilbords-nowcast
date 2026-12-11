@@ -1,5 +1,5 @@
 
-Successfully installed beautifulsoup4-4.15.0 certifi-2026.11.20 charset_normalizer-3.5.3 contourpy-1.4.0 cycler-0.12.1 et-xmlfile-2.0.0 fonttools-4.69.1 idna-3.21 iniconfig-2.3.1 kiwisolver-1.5.1 lxml-6.2.1 matplotlib-3.11.2 numpy-2.5.5 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pillow-13.0.0 pluggy-1.7.0 pygments-2.21.0 pyparsing-3.3.3 pytest-9.2.0 python-dateutil-4.0.0 requests-2.34.2 soupsieve-4.1.4 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0
+Successfully installed beautifulsoup4-4.15.0 certifi-2026.11.20 charset_normalizer-3.5.3 contourpy-1.4.0 cycler-0.12.1 et-xmlfile-2.0.0 fonttools-4.69.1 idna-3.22 iniconfig-2.3.1 kiwisolver-1.5.1 lxml-6.2.1 matplotlib-3.11.2 numpy-2.5.5 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pillow-13.0.0 pluggy-1.7.0 pygments-2.21.0 pyparsing-3.3.3 pytest-9.2.0 python-dateutil-4.0.0 requests-2.34.2 soupsieve-4.1.4 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
