@@ -22,7 +22,6 @@ Sentrallager holdt utenfor: 582
 
 | Salgsdag | Dag | Timer | Solgt, enheter | Mill. kr (medlem, inkl. mva) | Påfyll | Andel salg kampanje | Sentrallager ut | Nett: gikk tom / tilbake | Metode |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 2026-11-19 | tor | 23.9 | 32 121 | 11.04 | 28 335 | 77% | 207 | 261 / 217 | vare x butikk |
 | 2026-11-20 | fre | 24.0 | 35 821 | 12.26 | 24 260 | 77% | 185 | 290 / 121 | vare x butikk |
 | 2026-11-21 | lør | 24.0 | 43 087 | 15.18 | 8 697 | 76% | 192 | 292 / 151 | vare x butikk |
 | 2026-11-22 | søn | 24.1 | 5 157 | 1.98 | 3 102 | 81% | 7 | 371 / 42 | vare x butikk |
@@ -43,6 +42,7 @@ Sentrallager holdt utenfor: 582
 | 2026-12-10 | tor | 25.8 | 39 851 | 14.25 | 27 293 | 56% | 200 | 436 / 453 | vare x butikk |
 | 2026-12-11 | fre | 25.4 | 42 452 | 15.36 | 28 764 | 65% | 192 | 398 / 536 | vare x butikk |
 | 2026-12-12 | lør | 22.7 | 48 356 | 17.75 | 6 794 | 65% | 263 | 291 / 254 | vare x butikk |
+| 2026-12-13 | søn | 23.4 | 22 872 | 8.66 | 3 696 | 60% | 57 279 | 422 / 503 | vare x butikk |
 
 ## Tilbords
 
@@ -50,7 +50,7 @@ Sentrallager holdt utenfor: 582
 
 | Kontroll | Status | Resultat | Krav |
 |---|---|---|---|
-| 1 Søndag nær null | FEIL | søndag = 58% av en vanlig dag | søndag < 25 % av median hverdag |
+| 1 Søndag nær null | FEIL | søndag = 59% av en vanlig dag | søndag < 25 % av median hverdag |
 | 2 Ukemønster | OK | største dager: fre, lør; man-ons 9,494 mot tor-lør 13,210 enheter | lørdag blant de to største; man-ons lavere enn tor-lør |
 | 3 Stabil fordeling | OK | korrelasjon kategorier 0.99, butikker 0.86 | kategorier ≥ 0,85 og butikker ≥ 0,80 (første mot andre halvdel før Black Week) |
 | 4 Black Week-løft | FEIL | totalt x1.57; kampanjevarer x1.53, fullpris x1.73 | totalt > 1,3x ukene før, og større løft på kampanjevarer enn fullpris |
@@ -62,7 +62,6 @@ Sentrallager holdt utenfor: 758
 
 | Salgsdag | Dag | Timer | Solgt, enheter | Mill. kr (medlem, inkl. mva) | Påfyll | Andel salg kampanje | Sentrallager ut | Nett: gikk tom / tilbake | Metode |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 2026-11-19 | tor | 23.9 | 10 729 | 3.65 | 7 270 | 78% | 134 | 291 / 248 | vare x butikk |
 | 2026-11-20 | fre | 24.0 | 13 772 | 4.58 | 5 524 | 78% | 191 | 314 / 157 | vare x butikk |
 | 2026-11-21 | lør | 24.0 | 15 521 | 5.34 | 704 | 77% | 256 | 321 / 176 | vare x butikk |
 | 2026-11-22 | søn | 24.1 | 2 955 | 1.08 | 1 645 | 81% | 14 | 388 / 78 | vare x butikk |
@@ -83,4 +82,5 @@ Sentrallager holdt utenfor: 758
 | 2026-12-10 | tor | 25.8 | 15 425 | 5.17 | 9 193 | 65% | 161 | 406 / 444 | vare x butikk |
 | 2026-12-11 | fre | 25.3 | 15 101 | 5.28 | 5 841 | 70% | 316 | 357 / 495 | vare x butikk |
 | 2026-12-12 | lør | 22.6 | 16 942 | 5.90 | 3 613 | 70% | 236 | 284 / 259 | vare x butikk |
+| 2026-12-13 | søn | 23.4 | 7 994 | 2.93 | 3 116 | 62% | 69 | 400 / 501 | vare x butikk |
 
