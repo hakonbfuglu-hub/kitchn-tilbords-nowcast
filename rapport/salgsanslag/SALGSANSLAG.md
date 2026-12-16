@@ -22,7 +22,6 @@ Sentrallager holdt utenfor: 582
 
 | Salgsdag | Dag | Timer | Solgt, enheter | Mill. kr (medlem, inkl. mva) | Påfyll | Andel salg kampanje | Sentrallager ut | Nett: gikk tom / tilbake | Metode |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 2026-11-22 | søn | 24.1 | 5 157 | 1.98 | 3 102 | 81% | 7 | 371 / 42 | vare x butikk |
 | 2026-11-24 | tir | 33.3 | 47 636 | 16.76 | 35 917 | 75% | 168 | 474 / 252 | vare x butikk |
 | 2026-11-25 | ons | 22.8 | 29 765 | 10.54 | 25 907 | 76% | 94 | 366 / 307 | vare x butikk |
 | 2026-11-26 | tor | 23.8 | 35 974 | 12.75 | 27 319 | 75% | 165 | 378 / 281 | vare x butikk |
@@ -43,6 +42,7 @@ Sentrallager holdt utenfor: 582
 | 2026-12-13 | søn | 23.4 | 22 872 | 8.66 | 3 696 | 60% | 57 279 | 422 / 503 | vare x butikk |
 | 2026-12-14 | man | 25.3 | 43 713 | 16.34 | 13 236 | 56% | 212 | 544 / 525 | vare x butikk |
 | 2026-12-15 | tir | 28.6 | 45 331 | 15.85 | 28 424 | 61% | 200 207 | 491 / 572 | vare x butikk |
+| 2026-12-16 | ons | 15.4 | 18 845 | 6.61 | 11 773 | 61% | 800 106 | 132 / 179 | vare x butikk |
 
 ## Tilbords
 
@@ -62,7 +62,6 @@ Sentrallager holdt utenfor: 758
 
 | Salgsdag | Dag | Timer | Solgt, enheter | Mill. kr (medlem, inkl. mva) | Påfyll | Andel salg kampanje | Sentrallager ut | Nett: gikk tom / tilbake | Metode |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 2026-11-22 | søn | 24.1 | 2 955 | 1.08 | 1 645 | 81% | 14 | 388 / 78 | vare x butikk |
 | 2026-11-24 | tir | 33.3 | 19 142 | 6.55 | 15 028 | 77% | 259 | 467 / 242 | vare x butikk |
 | 2026-11-25 | ons | 22.8 | 11 384 | 3.89 | 5 689 | 77% | 129 | 328 / 287 | vare x butikk |
 | 2026-11-26 | tor | 23.8 | 14 700 | 5.03 | 8 379 | 76% | 195 | 374 / 261 | vare x butikk |
@@ -83,4 +82,5 @@ Sentrallager holdt utenfor: 758
 | 2026-12-13 | søn | 23.4 | 7 994 | 2.93 | 3 116 | 62% | 69 | 400 / 501 | vare x butikk |
 | 2026-12-14 | man | 25.4 | 15 213 | 5.59 | 5 605 | 54% | 1 462 746 | 522 / 460 | vare x butikk |
 | 2026-12-15 | tir | 28.5 | 15 127 | 5.30 | 7 485 | 62% | 44 790 043 | 437 / 600 | vare x butikk |
+| 2026-12-16 | ons | 15.4 | 7 371 | 2.66 | 2 844 | 51% | 107 | 135 / 187 | vare x butikk |
 
