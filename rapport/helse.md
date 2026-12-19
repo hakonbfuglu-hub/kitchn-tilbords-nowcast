@@ -1,38 +1,38 @@
-# Helsesjekk Kitchn 2026-12-18: OK
+# Helsesjekk Kitchn 2026-12-19: OK
 
-- Varer: 34329 (forrige kjøring: 34224); toppkategoriene oppgir 34335
-- Med pris: 100%, kampanjevare: 20%, på nettlager: 74%
-- Lager i butikk: 2 320 604 enheter i 153 butikker
+- Varer: 34351 (forrige kjøring: 34329); toppkategoriene oppgir 34357
+- Med pris: 100%, kampanjevare: 20%, på nettlager: 75%
+- Lager i butikk: 2 304 740 enheter i 153 butikker
 - Forsidebannere: 22, kampanjesider: 6
-- Forespørsler: 146, 141.6 MB, 13.0 min, HTTP: {'200': 146}
+- Forespørsler: 146, 142.2 MB, 12.7 min, HTTP: {'200': 146}
 
 | Kategori | Funnet | Oppgitt | Metode |
 |---|---:|---:|---|
-| /kjokken/ |  | 12822 | topp |
-| /borddekking/ |  | 12357 | topp |
-| /interior/ |  | 8341 | topp |
+| /kjokken/ |  | 12816 | topp |
+| /borddekking/ |  | 12350 | topp |
+| /interior/ |  | 8376 | topp |
 | /uterom/ |  | 815 | topp |
 | /borddekking/bestikk/ | 1211 | 1211 | side16 |
-| /borddekking/flasker-og-kanner/ | 1614 | 1614 | side21 |
+| /borddekking/flasker-og-kanner/ | 1616 | 1616 | side21 |
 | /borddekking/glass/ | 1547 | 1547 | side20 |
-| /borddekking/kopper-og-krus/ | 1679 | 1682 | side22 |
-| /borddekking/serveringstilbehor/ | 1621 | 1621 | side21 |
-| /borddekking/servisedeler/ | 4087 | 4087 | underkategorier |
+| /borddekking/kopper-og-krus/ | 1677 | 1680 | side21 |
+| /borddekking/serveringstilbehor/ | 1620 | 1620 | side21 |
+| /borddekking/servisedeler/ | 4081 | 4081 | underkategorier |
 | /borddekking/vin-og-barutstyr/ | 595 | 595 | side8 |
 | /interior/bad/ | 462 | 462 | side6 |
 | /interior/belysning/ | 297 | 297 | side4 |
-| /interior/dekor/ | 1622 | 1622 | side21 |
-| /interior/hjemme/ | 984 | 984 | side13 |
+| /interior/dekor/ | 1626 | 1626 | side21 |
+| /interior/hjemme/ | 983 | 983 | side13 |
 | /interior/klokker/ | 82 | 82 | side2 |
-| /interior/lys-og-lysestaker/ | 1448 | 1448 | side19 |
+| /interior/lys-og-lysestaker/ | 1447 | 1447 | side19 |
 | /interior/rengjoring/ | 379 | 379 | side5 |
-| /interior/tekstil/ | 2030 | 2030 | side26 |
+| /interior/tekstil/ | 2063 | 2063 | side26 |
 | /interior/tepper/ | 260 | 260 | side4 |
 | /interior/vaser-og-potter/ | 777 | 777 | side10 |
-| /kjokken/bakeutstyr/ | 1467 | 1468 | side19 |
-| /kjokken/gryter-og-panner/ | 2052 | 2052 | side26 |
+| /kjokken/bakeutstyr/ | 1465 | 1466 | side19 |
+| /kjokken/gryter-og-panner/ | 2050 | 2050 | side26 |
 | /kjokken/kjokkenapparater/ | 1867 | 1869 | side24 |
-| /kjokken/kjokkenkniver/ | 1009 | 1009 | side13 |
+| /kjokken/kjokkenkniver/ | 1007 | 1007 | side13 |
 | /kjokken/kjokkentekstil/ | 832 | 832 | side11 |
 | /kjokken/kjokkenutstyr/ | 3878 | 3878 | underkategorier |
 | /kjokken/mat-og-drikke/ | 570 | 570 | side8 |
@@ -42,46 +42,43 @@
 | /uterom/matlaging-og-servering/ | 161 | 161 | side3 |
 | /uterom/varme-og-utebelysning/ | 106 | 106 | side2 |
 
-# Helsesjekk Tilbords 2026-12-18: FEIL
+# Helsesjekk Tilbords 2026-12-19: OK
 
-**Problemer:**
-- under 90 % av oppgitt antall i: /interior/klokker/
-
-- Varer: 35527 (forrige kjøring: 35302); toppkategoriene oppgir 35661
+- Varer: 35501 (forrige kjøring: 35527); toppkategoriene oppgir 35569
 - Med pris: 100%, kampanjevare: 14%, på nettlager: 78%
-- Lager i butikk: 831 597 enheter i 56 butikker
+- Lager i butikk: 820 768 enheter i 56 butikker
 - Forsidebannere: 21, kampanjesider: 7
-- Forespørsler: 159, 130.7 MB, 14.4 min, HTTP: {'200': 159}
+- Forespørsler: 147, 126.6 MB, 12.8 min, HTTP: {'200': 147}
 
 | Kategori | Funnet | Oppgitt | Metode |
 |---|---:|---:|---|
-| /kjokken/ |  | 12825 | topp |
-| /borddekking/ |  | 13141 | topp |
-| /interior/ |  | 8851 | topp |
-| /uterom/ |  | 844 | topp |
-| /borddekking/bestikk/ | 1376 | 1379 | side18 |
-| /borddekking/flasker-og-kanner/ | 1672 | 1679 | side21 |
-| /borddekking/glass/ | 1635 | 1645 | side21 |
-| /borddekking/kopper-og-krus/ | 1716 | 1734 | side22 |
+| /kjokken/ |  | 12787 | topp |
+| /borddekking/ |  | 13066 | topp |
+| /interior/ |  | 8874 | topp |
+| /uterom/ |  | 842 | topp |
+| /borddekking/bestikk/ | 1377 | 1377 | side18 |
+| /borddekking/flasker-og-kanner/ | 1674 | 1674 | side21 |
+| /borddekking/glass/ | 1635 | 1635 | side21 |
+| /borddekking/kopper-og-krus/ | 1717 | 1717 | side22 |
 | /borddekking/serveringstilbehor/ | 1702 | 1702 | side22 |
-| /borddekking/servisedeler/ | 4279 | 4316 | underkategorier |
-| /borddekking/vin-og-barutstyr/ | 686 | 686 | side9 |
+| /borddekking/servisedeler/ | 4276 | 4276 | underkategorier |
+| /borddekking/vin-og-barutstyr/ | 685 | 685 | side9 |
 | /interior/bad/ | 479 | 479 | side6 |
 | /interior/belysning/ | 371 | 371 | side5 |
-| /interior/dekor/ | 1770 | 1772 | side23 |
-| /interior/hjemme/ | 994 | 994 | side13 |
-| /interior/klokker/ | 62 | 74 | underkategorier |
-| /interior/lys-og-lysestaker/ | 1575 | 1577 | side20 |
-| /interior/rengjoring/ | 386 | 389 | side5 |
-| /interior/tekstil/ | 2051 | 2052 | side26 |
+| /interior/dekor/ | 1774 | 1774 | side23 |
+| /interior/hjemme/ | 993 | 993 | side13 |
+| /interior/klokker/ | 0 | 0 | side1 |
+| /interior/lys-og-lysestaker/ | 1576 | 1576 | side20 |
+| /interior/rengjoring/ | 387 | 387 | side5 |
+| /interior/tekstil/ | 2084 | 2084 | side27 |
 | /interior/tepper/ | 263 | 263 | side4 |
-| /interior/vaser-og-potter/ | 878 | 880 | side11 |
-| /kjokken/bakeutstyr/ | 1478 | 1481 | side19 |
-| /kjokken/gryter-og-panner/ | 2009 | 2016 | side26 |
-| /kjokken/kjokkenapparater/ | 1810 | 1811 | side23 |
-| /kjokken/kjokkenkniver/ | 1078 | 1078 | side14 |
-| /kjokken/kjokkentekstil/ | 810 | 820 | side11 |
-| /kjokken/kjokkenutstyr/ | 3870 | 3881 | underkategorier |
+| /interior/vaser-og-potter/ | 879 | 879 | side11 |
+| /kjokken/bakeutstyr/ | 1476 | 1476 | side19 |
+| /kjokken/gryter-og-panner/ | 2009 | 2009 | side26 |
+| /kjokken/kjokkenapparater/ | 1810 | 1810 | side23 |
+| /kjokken/kjokkenkniver/ | 1077 | 1077 | side14 |
+| /kjokken/kjokkentekstil/ | 810 | 810 | side11 |
+| /kjokken/kjokkenutstyr/ | 3870 | 3870 | underkategorier |
 | /kjokken/mat-og-drikke/ | 496 | 496 | side7 |
 | /kjokken/oppbevaring/ | 1239 | 1239 | side16 |
 | /uterom/grill/ | 416 | 416 | side6 |
