@@ -10,7 +10,7 @@ Nedre anslag på salg i fysiske butikker: fall i lager per vare og butikk fra é
 
 | Kontroll | Status | Resultat | Krav |
 |---|---|---|---|
-| 1 Søndag nær null | FEIL | søndag = 86% av en vanlig dag | søndag < 25 % av median hverdag |
+| 1 Søndag nær null | FEIL | søndag = 88% av en vanlig dag | søndag < 25 % av median hverdag |
 | 2 Ukemønster | FEIL | største dager: ons, tir; man-ons 790,754 mot tor-lør 35,155 enheter | lørdag blant de to største; man-ons lavere enn tor-lør |
 | 3 Stabil fordeling | FEIL | korrelasjon kategorier 0.32, butikker 0.02 | kategorier ≥ 0,85 og butikker ≥ 0,80 (første mot andre halvdel før Black Week) |
 | 4 Black Week-løft | OK | totalt x31.28; kampanjevarer x32.08, fullpris x1.64 | totalt > 1,3x ukene før, og større løft på kampanjevarer enn fullpris |
@@ -22,7 +22,6 @@ Sentrallager holdt utenfor: ingen
 
 | Salgsdag | Dag | Timer | Solgt, enheter | Mill. kr (medlem, inkl. mva) | Påfyll | Andel salg kampanje | Sentrallager ut | Nett: gikk tom / tilbake | Metode |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 2026-11-28 | lør | 23.5 | 44 038 433 | 52612.35 | 17 454 | 100% | 0 | 690 / 130 | vare x butikk |
 | 2026-11-29 | søn | 24.1 | 50 402 | 18.76 | 7 438 | 76% | 0 | 622 / 76 | vare x butikk |
 | 2026-11-30 | man | 25.4 | 20 474 | 8.02 | 8 130 | 79% | 0 | 648 / 226 | vare x butikk |
 | 2026-12-01 | tir | 31.5 | 57 531 | 20.50 | 26 475 | 57% | 0 | 635 / 610 | vare x butikk |
@@ -43,6 +42,7 @@ Sentrallager holdt utenfor: ingen
 | 2026-12-18 | fre | 23.9 | 45 456 | 15.58 | 28 527 | 64% | 0 | 181 / 483 | vare x butikk |
 | 2026-12-18 | fre | 23.8 | 46 528 | 16.50 | 31 219 | 63% | 0 | 119 / 417 | vare x butikk |
 | 2026-12-19 | lør | 24.1 | 56 366 | 20.26 | 17 315 | 62% | 0 | 124 / 211 | vare x butikk |
+| 2026-12-21 | man | 25.0 | 33 514 | 12.33 | 5 754 | 62% | 0 | 163 / 673 | vare x butikk |
 
 ## Tilbords
 
@@ -50,7 +50,7 @@ Sentrallager holdt utenfor: ingen
 
 | Kontroll | Status | Resultat | Krav |
 |---|---|---|---|
-| 1 Søndag nær null | FEIL | søndag = 67% av en vanlig dag | søndag < 25 % av median hverdag |
+| 1 Søndag nær null | FEIL | søndag = 68% av en vanlig dag | søndag < 25 % av median hverdag |
 | 2 Ukemønster | OK | største dager: fre, lør; man-ons 9,622 mot tor-lør 13,406 enheter | lørdag blant de to største; man-ons lavere enn tor-lør |
 | 3 Stabil fordeling | OK | korrelasjon kategorier 0.99, butikker 0.87 | kategorier ≥ 0,85 og butikker ≥ 0,80 (første mot andre halvdel før Black Week) |
 | 4 Black Week-løft | FEIL | totalt x1.57; kampanjevarer x1.53, fullpris x1.73 | totalt > 1,3x ukene før, og større løft på kampanjevarer enn fullpris |
@@ -62,7 +62,6 @@ Sentrallager holdt utenfor: ingen
 
 | Salgsdag | Dag | Timer | Solgt, enheter | Mill. kr (medlem, inkl. mva) | Påfyll | Andel salg kampanje | Sentrallager ut | Nett: gikk tom / tilbake | Metode |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 2026-11-28 | lør | 23.5 | 25 434 | 9.07 | 3 540 | 75% | 0 | 664 / 140 | vare x butikk |
 | 2026-11-29 | søn | 24.1 | 17 573 | 6.14 | 1 507 | 75% | 0 | 593 / 78 | vare x butikk |
 | 2026-11-30 | man | 25.4 | 8 061 | 2.68 | 2 340 | 79% | 0 | 642 / 239 | vare x butikk |
 | 2026-12-01 | tir | 31.5 | 18 190 | 6.55 | 8 483 | 65% | 0 | 624 / 668 | vare x butikk |
@@ -83,4 +82,5 @@ Sentrallager holdt utenfor: ingen
 | 2026-12-18 | fre | 23.9 | 16 940 | 5.93 | 7 733 | 52% | 0 | 174 / 447 | vare x butikk |
 | 2026-12-19 | lør | 23.8 | 17 217 | 6.26 | 6 360 | 53% | 0 | 143 / 427 | vare x butikk |
 | 2026-12-20 | søn | 24.1 | 18 810 | 6.67 | 2 378 | 54% | 0 | 138 / 175 | vare x butikk |
+| 2026-12-21 | man | 25.0 | 12 810 | 4.87 | 2 063 | 54% | 0 | 143 / 617 | vare x butikk |
 
