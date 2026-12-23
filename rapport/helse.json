@@ -1,31 +1,31 @@
 [
   {
     "butikk": "kitchn",
-    "dato": "2026-12-22",
+    "dato": "2026-12-23",
     "uke": "2026-W52",
     "status": "OK",
     "problemer": [],
-    "varer": 34434,
-    "varer_forrige": 34352,
-    "oppgitt_toppkategorier": 34436,
+    "varer": 34433,
+    "varer_forrige": 34434,
+    "oppgitt_toppkategorier": 34440,
     "andel_med_pris": 1.0,
     "andel_kampanjevare": 0.198,
-    "andel_paa_nettlager": 0.784,
-    "butikkenheter": 2205557,
+    "andel_paa_nettlager": 0.796,
+    "butikkenheter": 2176204,
     "fysiske_butikker": 153,
-    "forside_bannere": 21,
+    "forside_bannere": 22,
     "kampanjesider": 5,
     "foresporsler": 145,
-    "mb": 141.1,
+    "mb": 141.7,
     "http_status": {
       "200": 145
     },
-    "minutter": 12.6,
+    "minutter": 12.8,
     "kategorier": [
       {
         "category": "/kjokken/",
         "depth": 1,
-        "site_total": 12843,
+        "site_total": 12845,
         "found": null,
         "requests": 1,
         "method": "topp"
@@ -33,7 +33,7 @@
       {
         "category": "/borddekking/",
         "depth": 1,
-        "site_total": 12377,
+        "site_total": 12384,
         "found": null,
         "requests": 1,
         "method": "topp"
@@ -41,7 +41,7 @@
       {
         "category": "/interior/",
         "depth": 1,
-        "site_total": 8401,
+        "site_total": 8396,
         "found": null,
         "requests": 1,
         "method": "topp"
@@ -57,24 +57,24 @@
       {
         "category": "/borddekking/bestikk/",
         "depth": 2,
-        "site_total": 1211,
-        "found": 1211,
+        "site_total": 1212,
+        "found": 1212,
         "requests": 2,
         "method": "side16"
       },
       {
         "category": "/borddekking/flasker-og-kanner/",
         "depth": 2,
-        "site_total": 1615,
-        "found": 1615,
+        "site_total": 1614,
+        "found": 1614,
         "requests": 2,
         "method": "side21"
       },
       {
         "category": "/borddekking/glass/",
         "depth": 2,
-        "site_total": 1548,
-        "found": 1548,
+        "site_total": 1547,
+        "found": 1547,
         "requests": 2,
         "method": "side20"
       },
@@ -82,23 +82,23 @@
         "category": "/borddekking/kopper-og-krus/",
         "depth": 2,
         "site_total": 1682,
-        "found": 1680,
+        "found": 1679,
         "requests": 2,
         "method": "side22"
       },
       {
         "category": "/borddekking/serveringstilbehor/",
         "depth": 2,
-        "site_total": 1631,
-        "found": 1631,
+        "site_total": 1635,
+        "found": 1635,
         "requests": 2,
         "method": "side21"
       },
       {
         "category": "/borddekking/servisedeler/",
         "depth": 2,
-        "site_total": 4094,
-        "found": 4094,
+        "site_total": 4098,
+        "found": 4098,
         "requests": 1,
         "method": "underkategorier"
       },
@@ -129,16 +129,16 @@
       {
         "category": "/interior/dekor/",
         "depth": 2,
-        "site_total": 1630,
-        "found": 1630,
+        "site_total": 1629,
+        "found": 1629,
         "requests": 2,
         "method": "side21"
       },
       {
         "category": "/interior/hjemme/",
         "depth": 2,
-        "site_total": 987,
-        "found": 987,
+        "site_total": 989,
+        "found": 989,
         "requests": 2,
         "method": "side13"
       },
@@ -153,8 +153,8 @@
       {
         "category": "/interior/lys-og-lysestaker/",
         "depth": 2,
-        "site_total": 1452,
-        "found": 1452,
+        "site_total": 1450,
+        "found": 1450,
         "requests": 2,
         "method": "side19"
       },
@@ -169,8 +169,8 @@
       {
         "category": "/interior/tekstil/",
         "depth": 2,
-        "site_total": 2078,
-        "found": 2078,
+        "site_total": 2076,
+        "found": 2076,
         "requests": 2,
         "method": "side26"
       },
@@ -185,8 +185,8 @@
       {
         "category": "/interior/vaser-og-potter/",
         "depth": 2,
-        "site_total": 775,
-        "found": 775,
+        "site_total": 773,
+        "found": 773,
         "requests": 2,
         "method": "side10"
       },
@@ -201,16 +201,16 @@
       {
         "category": "/kjokken/gryter-og-panner/",
         "depth": 2,
-        "site_total": 2064,
-        "found": 2064,
+        "site_total": 2062,
+        "found": 2062,
         "requests": 2,
         "method": "side26"
       },
       {
         "category": "/kjokken/kjokkenapparater/",
         "depth": 2,
-        "site_total": 1867,
-        "found": 1867,
+        "site_total": 1865,
+        "found": 1865,
         "requests": 2,
         "method": "side24"
       },
@@ -233,8 +233,8 @@
       {
         "category": "/kjokken/kjokkenutstyr/",
         "depth": 2,
-        "site_total": 3888,
-        "found": 3888,
+        "site_total": 3887,
+        "found": 3887,
         "requests": 1,
         "method": "underkategorier"
       },
@@ -249,8 +249,8 @@
       {
         "category": "/kjokken/oppbevaring/",
         "depth": 2,
-        "site_total": 1147,
-        "found": 1147,
+        "site_total": 1150,
+        "found": 1150,
         "requests": 2,
         "method": "side15"
       },
@@ -290,26 +290,26 @@
   },
   {
     "butikk": "tilbords",
-    "dato": "2026-12-22",
+    "dato": "2026-12-23",
     "uke": "2026-W52",
     "status": "OK",
     "problemer": [],
-    "varer": 35504,
-    "varer_forrige": 35531,
-    "oppgitt_toppkategorier": 35675,
+    "varer": 35648,
+    "varer_forrige": 35504,
+    "oppgitt_toppkategorier": 35674,
     "andel_med_pris": 1.0,
-    "andel_kampanjevare": 0.138,
-    "andel_paa_nettlager": 0.812,
-    "butikkenheter": 771368,
+    "andel_kampanjevare": 0.14,
+    "andel_paa_nettlager": 0.824,
+    "butikkenheter": 762471,
     "fysiske_butikker": 56,
-    "forside_bannere": 20,
+    "forside_bannere": 21,
     "kampanjesider": 6,
-    "foresporsler": 145,
-    "mb": 124.9,
+    "foresporsler": 146,
+    "mb": 127.5,
     "http_status": {
-      "200": 145
+      "200": 146
     },
-    "minutter": 13.8,
+    "minutter": 12.7,
     "kategorier": [
       {
         "category": "/kjokken/",
@@ -322,7 +322,7 @@
       {
         "category": "/borddekking/",
         "depth": 1,
-        "site_total": 13103,
+        "site_total": 13106,
         "found": null,
         "requests": 1,
         "method": "topp"
@@ -330,7 +330,7 @@
       {
         "category": "/interior/",
         "depth": 1,
-        "site_total": 8906,
+        "site_total": 8902,
         "found": null,
         "requests": 1,
         "method": "topp"
@@ -346,8 +346,8 @@
       {
         "category": "/borddekking/bestikk/",
         "depth": 2,
-        "site_total": 1377,
-        "found": 1377,
+        "site_total": 1378,
+        "found": 1378,
         "requests": 2,
         "method": "side18"
       },
@@ -362,40 +362,40 @@
       {
         "category": "/borddekking/glass/",
         "depth": 2,
-        "site_total": 1638,
-        "found": 1638,
+        "site_total": 1637,
+        "found": 1637,
         "requests": 2,
         "method": "side21"
       },
       {
         "category": "/borddekking/kopper-og-krus/",
         "depth": 2,
-        "site_total": 1720,
-        "found": 1720,
+        "site_total": 1718,
+        "found": 1718,
         "requests": 2,
         "method": "side22"
       },
       {
         "category": "/borddekking/serveringstilbehor/",
         "depth": 2,
-        "site_total": 1714,
-        "found": 1714,
+        "site_total": 1717,
+        "found": 1717,
         "requests": 2,
         "method": "side22"
       },
       {
         "category": "/borddekking/servisedeler/",
         "depth": 2,
-        "site_total": 4290,
-        "found": 4290,
+        "site_total": 4291,
+        "found": 4291,
         "requests": 1,
         "method": "underkategorier"
       },
       {
         "category": "/borddekking/vin-og-barutstyr/",
         "depth": 2,
-        "site_total": 688,
-        "found": 688,
+        "site_total": 689,
+        "found": 689,
         "requests": 2,
         "method": "side9"
       },
@@ -442,8 +442,8 @@
       {
         "category": "/interior/lys-og-lysestaker/",
         "depth": 2,
-        "site_total": 1584,
-        "found": 1584,
+        "site_total": 1583,
+        "found": 1583,
         "requests": 2,
         "method": "side20"
       },
@@ -458,8 +458,8 @@
       {
         "category": "/interior/tekstil/",
         "depth": 2,
-        "site_total": 2099,
-        "found": 2098,
+        "site_total": 2097,
+        "found": 2097,
         "requests": 2,
         "method": "side27"
       },
@@ -474,8 +474,8 @@
       {
         "category": "/interior/vaser-og-potter/",
         "depth": 2,
-        "site_total": 879,
-        "found": 879,
+        "site_total": 878,
+        "found": 878,
         "requests": 2,
         "method": "side11"
       },
@@ -483,15 +483,15 @@
         "category": "/kjokken/bakeutstyr/",
         "depth": 2,
         "site_total": 1473,
-        "found": 1472,
+        "found": 1473,
         "requests": 2,
         "method": "side19"
       },
       {
         "category": "/kjokken/gryter-og-panner/",
         "depth": 2,
-        "site_total": 2025,
-        "found": 2025,
+        "site_total": 2023,
+        "found": 2023,
         "requests": 2,
         "method": "side26"
       },
@@ -506,8 +506,8 @@
       {
         "category": "/kjokken/kjokkenkniver/",
         "depth": 2,
-        "site_total": 1078,
-        "found": 1078,
+        "site_total": 1079,
+        "found": 1079,
         "requests": 2,
         "method": "side14"
       },
@@ -523,7 +523,7 @@
         "category": "/kjokken/kjokkenutstyr/",
         "depth": 2,
         "site_total": 3885,
-        "found": 3716,
+        "found": 3859,
         "requests": 1,
         "method": "underkategorier"
       },
@@ -538,8 +538,8 @@
       {
         "category": "/kjokken/oppbevaring/",
         "depth": 2,
-        "site_total": 1243,
-        "found": 1243,
+        "site_total": 1244,
+        "found": 1244,
         "requests": 2,
         "method": "side16"
       },
