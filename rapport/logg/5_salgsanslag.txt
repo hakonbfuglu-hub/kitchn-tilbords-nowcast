@@ -16,7 +16,6 @@ Sentrallager holdt utenfor: ingen
 
 | Salgsdag | Dag | Timer | Solgt, enheter | Mill. kr (medlem, inkl. mva) | Påfyll | Andel salg kampanje | Sentrallager ut | Nett: gikk tom / tilbake | Metode |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 2026-12-10 | tor | 25.8 | 15 586 | 5.23 | 46 261 637 | 65% | 0 | 406 / 444 | vare x butikk |
 | 2026-12-11 | fre | 25.3 | 15 417 | 5.38 | 5 844 | 70% | 0 | 357 / 495 | vare x butikk |
 | 2026-12-12 | lør | 22.6 | 17 178 | 5.98 | 3 618 | 70% | 0 | 284 / 259 | vare x butikk |
 | 2026-12-13 | søn | 23.4 | 8 063 | 2.96 | 3 116 | 62% | 0 | 400 / 501 | vare x butikk |
@@ -37,4 +36,5 @@ Sentrallager holdt utenfor: ingen
 | 2026-12-28 | man | 25.0 | 2 081 | 0.85 | 2 768 | 57% | 0 | 190 / 208 | vare x butikk |
 | 2026-12-29 | tir | 23.6 | 11 426 | 4.32 | 8 829 | 62% | 0 | 335 / 222 | vare x butikk |
 | 2026-12-30 | ons | 23.9 | 10 313 | 3.68 | 6 335 | 61% | 0 | 280 / 173 | vare x butikk |
+| 2026-12-31 | tor | 23.9 | 10 233 | 3.68 | 7 505 | 62% | 0 | 289 / 61 | vare x butikk |
 
